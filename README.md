@@ -22,16 +22,15 @@ The project developed:
 - <b>Streamlit</b> (prototype UI and onboarding UI)  
 - <b>Google Generative AI SDK</b> (Gemini API)  
 - <b>DeepSeek API</b>  
-- <b>Jupyter Notebooks</b> (evaluation pipelines)  
-- <b>Excel</b> (survey data aggregation and analysis)  
-
+- <b> Natural language Processing (NLP) </b>
+- <b> Flesch Reading Ease </b>
+- <b> Cosine Similarity </b>
 ---
 
 <h2>Problem Statement</h2>
 - <b>Goal:</b> Design and evaluate a prototype communication device that generates selectable response options for MND patients using LLMs.  
 - <b>Users & stakeholders:</b> People with MND, AAC device manufacturers, healthcare providers, and AI-for-good organisations.  
-- <b>Success criteria:</b> Responses must be generated quickly (<5 seconds), be easy to read, diverse, and aligned with persona style.  
-- <b>Constraints:</b> Ethical AI use, safety (no sensitive data leakage), and accessibility (fatigue-aware).  
+- <b>Success criteria:</b> Responses must be generated quickly (<5 seconds), be easy to read, diverse, and aligned with persona style.
 
 ---
 
