@@ -1,4 +1,4 @@
-<h1>Generative AI for Assistive Communication in Motor Neurone Disease (MND)</h1>
+<h1>Use of Generative AI for Assistive Communication in Motor Neuron Disease Patients</h1>
 
 <h2>Description</h2>
 This project was carried out in collaboration with <b>Rolls-Royce AI for Good</b> and co-supervised by Citibank as part of the MSc in Business Analytics Applied Research Project (City, University of London).  
